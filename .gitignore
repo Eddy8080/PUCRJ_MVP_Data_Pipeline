@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Raw datasets e arquivos pesados de dados
+*.csv
+*.tsv
+*.parquet
+*.json.gz
+*.tar.gz
+*.zip
+
+# Ignora imagens soltas na raiz, preservando apenas docs/screenshots/
+/*.png
+/*.jpg
+/*.jpeg
+!docs/screenshots/*.png
+!docs/screenshots/*.jpg
+
+# Databricks artifacts
+*.dbc
+*.dbfs
